@@ -71,5 +71,5 @@ public void Tick(float deltaTime)
 ```c#
 this.Context.RegisterProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATING_WITH_GAME>();
 ```
-**Enjoy your mod**
+### Enjoy your mod
 With this your mod should be ready for the very first test run. Hit F5 again, let the game load and see if the game behaves how you expect it to. If yes, congrats, you have your first mod ready for shipping :tada:
