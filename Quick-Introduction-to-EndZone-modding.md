@@ -29,6 +29,8 @@ Once you have a rough idea what system you'll be mod*ifying* it's time to get to
 From my experience the best way to understand how things work is to observe them in action. Fortunately we can do this with debugger (integrated part of dnSpy). <br><br>
 Unity games need a bit of special  treatment before you can attach debugger to them. Nothing complicated, it's well explained in the link below, follow it and you'll be fine. <br>
 https://github.com/0xd4d/dnSpy/wiki/Debugging-Unity-Games
+> **Note:** Prebuilt Debug Mono runtime libraries are currently not available on official repo. <br> You can follow advanced steps in the guide and build your own libs or I've found alternative source here (use on your own risk): <br> https://github.com/wh0am15533/dnSpy-Unity-mono/blob/dnSpy/CustomBuilds/Unity-2020.1.3-Mono-Patched.rar
+
  <br><br> After successfully attaching the debugger to the game, place a breakpoint somewhere in the identified code from the previous step and make the game use the code by performing appropriate in-game action (if necessary). Once the game stops in the debugger at your breakpoint you're free to step around and get to know the system, instruction after instruction, by stepping the logic line by line.
  <br><br>Again, your free to use any debugger you like, any managed debugger that can attach to Mono CLR runtime will do.
  
