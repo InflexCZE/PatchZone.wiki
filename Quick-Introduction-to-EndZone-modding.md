@@ -11,7 +11,7 @@ There is ton of online tutorials and crash courses, pick one.  <br>
 I'll mention Microsoft's official guide as an example: <br>
 https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/
 
-### Get dnSpy** (*Optional, but recommended*)
+### Get dnSpy (*Optional, but recommended*)
 https://github.com/0xd4d/dnSpy  <br>
 Once you know how to read the game's code, you'll also need a tool that will show it to you. <br>
 You're free to choose any tool you like, I like dnSpy, so I'll continue this tutorial with it.
