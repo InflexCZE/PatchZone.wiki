@@ -57,7 +57,7 @@ As I've said before, vanilla gamelogic is structured into systems/services. Patc
 Once you verify that everything works and your mod loads into the game you can go ahead and add new service into the project. <br>
 You can either clone the `LocalizationService` or type it by hand, the template is following:
 ```c#
-public class YOUR_NAME : ProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATING_WITH_GAME>
+public class YOUR_NAME : ProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATION_WITH_GAME>
 {
     //Future logic goes here
 }
@@ -75,7 +75,7 @@ public void Tick(float deltaTime)
 <br>Finally, you need to tell the PatchZone to load your shiny new service into the game.<br>
 It's very simple, locate `MY_MOD_NAME.OnBeforeGameStart` method in your mod and add the following line into it:
 ```c#
-this.Context.RegisterProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATING_WITH_GAME>();
+this.Context.RegisterProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATION_WITH_GAME>();
 ```
 ### Enjoy your mod
 With this your mod should be ready for the very first test run. Hit F5 to start the game again, let it load and see if the game behaves how you expect it to.<br>
