@@ -73,7 +73,9 @@ public void Tick(float deltaTime)
 }
 ```
 <br>Finally, you need to tell the PatchZone to load your shiny new service into the game.<br>
-It's very simple, locate `MY_MOD_NAME.OnBeforeGameStart` method in your mod and add the following line into it:
+It's very simple, locate `MY_MOD_NAME.OnBeforeGameStart` method in your mod, that would be here:<br>
+https://github.com/InflexCZE/PatchZone/blob/master/Assets/ModTemplate/___MOD_NAME___/___MOD_NAME___.cs#L26 <br>
+and add the following line at the end of the method body:
 ```c#
 this.Context.RegisterProxyService<YOUR_NAME, INTERFACE_FOR_COMMUNICATION_WITH_GAME>();
 ```
